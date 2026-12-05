@@ -11,6 +11,7 @@ const hasError = Astro.url.searchParams.get("error") === "true";
         <span class="tag">CONTACT</span>
         <h1>Get in Touch</h1>
         <p>Interested in connecting with people working on pharmacy data, RWE, tokenized signal, and the commercial motions built on top.</p>
+        <p class="consulting-note">Looking for consulting on licensed pharma data? Visit <a href="https://clearflowdata.com" target="_blank" rel="noopener">clearflowdata.com</a> or email <a href="mailto:nick@clearflowdata.com">nick@clearflowdata.com</a>.</p>
       </div>
 
       <div class="calendly-section">
@@ -157,6 +158,8 @@ const hasError = Astro.url.searchParams.get("error") === "true";
     .tag { font-family: 'JetBrains Mono', monospace; color: var(--primary-color); font-size: 11px; letter-spacing: 0.15em; display: block; margin-bottom: 16px; }
     .contact-header h1 { font-size: 32px; font-weight: 700; margin-bottom: 12px; }
     .contact-header p { color: var(--text-muted); font-size: 15px; line-height: 1.6; }
+    .contact-header .consulting-note { margin-top: 12px; font-size: 14px; }
+    .consulting-note a { color: var(--primary-color); text-decoration: none; border-bottom: 1px solid currentColor; }
 
     .calendly-section { text-align: center; margin-bottom: 8px; }
     .calendly-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; width: 100%; padding: 16px; background: #191918; color: #ffffff; border-radius: 10px; font-size: 16px; font-weight: 600; text-decoration: none; transition: all 0.3s; box-shadow: 0 4px 24px var(--primary-glow); }

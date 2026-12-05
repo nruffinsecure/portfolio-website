@@ -73,6 +73,20 @@ import Hero from "../components/Hero.astro";
         <a href="/experience" class="platform-cta reveal reveal-delay-3">See the full experience &rarr;</a>
       </div>
     </section>
+
+    <section class="focus-section consulting-section">
+      <div class="platform-content">
+        <span class="section-tag reveal">CONSULTING</span>
+        <h3 class="reveal reveal-delay-1">Licensing pharma claims or real-world data?</h3>
+        <p class="platform-lede reveal reveal-delay-1">
+          Through Clearflow Data I work for the buyer: diligence on a vendor's data before you sign, onboarding that checks every delivery, and monitoring that keeps the feed trustworthy.
+        </p>
+        <div class="consulting-actions reveal reveal-delay-2">
+          <a href="https://clearflowdata.com" target="_blank" rel="noopener" class="platform-cta">Visit clearflowdata.com &rarr;</a>
+          <a href="mailto:nick@clearflowdata.com" class="platform-cta">nick@clearflowdata.com</a>
+        </div>
+      </div>
+    </section>
   </div>
 </MainLayout>
 
@@ -150,6 +164,8 @@ import Hero from "../components/Hero.astro";
   .platform-lede { font-size: 1.05rem; color: var(--text-muted); line-height: 1.75; margin-bottom: 2rem; }
   .platform-cta { color: var(--primary-color); text-decoration: none; font-size: 1rem; font-weight: 500; transition: opacity 0.3s; }
   .platform-cta:hover { opacity: 0.7; }
+  .consulting-section { border-top: 1px solid rgba(0, 0, 0, 0.06); }
+  .consulting-actions { display: flex; gap: 32px; justify-content: center; flex-wrap: wrap; }
 
   @media (max-width: 768px) {
     .focus-grid { grid-template-columns: 1fr; }
