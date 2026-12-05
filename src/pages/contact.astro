@@ -14,15 +14,6 @@ const hasError = Astro.url.searchParams.get("error") === "true";
         <p class="consulting-note">Looking for consulting on licensed pharma data? Visit <a href="https://clearflowdata.com" target="_blank" rel="noopener">clearflowdata.com</a> or email <a href="mailto:nick@clearflowdata.com">nick@clearflowdata.com</a>.</p>
       </div>
 
-      <div class="calendly-section">
-        <a href="https://calendly.com/nickruffin" target="_blank" class="calendly-btn">
-          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
-          Schedule a Call
-        </a>
-      </div>
-
-      <div class="or-divider"><span>or send a message</span></div>
-
       {hasError && (
         <div class="error-banner">Something went wrong. Please try again or email me directly at nruffinsecure@gmail.com.</div>
       )}
@@ -161,13 +152,7 @@ const hasError = Astro.url.searchParams.get("error") === "true";
     .contact-header .consulting-note { margin-top: 12px; font-size: 14px; }
     .consulting-note a { color: var(--primary-color); text-decoration: none; border-bottom: 1px solid currentColor; }
 
-    .calendly-section { text-align: center; margin-bottom: 8px; }
-    .calendly-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; width: 100%; padding: 16px; background: #191918; color: #ffffff; border-radius: 10px; font-size: 16px; font-weight: 600; text-decoration: none; transition: all 0.3s; box-shadow: 0 4px 24px var(--primary-glow); }
-    .calendly-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 40px rgba(0, 0, 0, 0.12); }
 
-    .or-divider { text-align: center; margin: 24px 0; position: relative; }
-    .or-divider::before { content: ""; position: absolute; top: 50%; left: 0; right: 0; height: 1px; background: rgba(0, 0, 0, 0.06); }
-    .or-divider span { position: relative; background: #080010; padding: 0 16px; color: var(--text-muted); font-size: 13px; }
 
     .error-banner { background: rgba(255, 59, 48, 0.1); border: 1px solid rgba(255, 59, 48, 0.2); border-radius: 10px; padding: 14px 16px; margin-bottom: 24px; color: #ff6b6b; font-size: 14px; text-align: center; }
 
